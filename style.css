@@ -300,3 +300,64 @@ img {
   padding-top: 35px;
   opacity: 60%;
 }
+
+.navbar-brand {
+  min-width: 0;
+  max-width: calc(100% - 72px);
+}
+
+.navbar-brand img {
+  max-width: 100%;
+  height: auto;
+}
+
+.Main {
+  background-color: #2d2e32;
+  padding: 150px clamp(16px, 5vw, 50px) 40px;
+}
+
+.Main h2 {
+  font-size: clamp(36px, 7vw, 70px);
+}
+
+.Main h2 span {
+  font-size: clamp(26px, 5vw, 50px);
+}
+
+#projects,
+.Skills {
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 32px 16px;
+}
+
+.project-card,
+.card {
+  flex: 1 1 300px;
+  min-width: 0;
+  max-width: 500px;
+  margin: 0;
+}
+
+.project-card img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-inline: auto;
+}
+
+.form-control {
+  width: clamp(120px, 20vw, 260px);
+}
+
+.footer {
+  flex-wrap: wrap;
+  max-height: none;
+}
+
+@media (max-width: 991.98px) {
+  .form-control {
+    width: 100%;
+    min-width: 0;
+  }
+}
